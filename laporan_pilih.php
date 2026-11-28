@@ -26,36 +26,4 @@
             ?>
         </select>
     </div>
-    
-    <div id="pesakit" style="display:none">
-        <select name="idpesakit">
-            <?php
-                include('sambungan.php');
-                $sql = "select * from pesakit";
-                $data = mysqli_query($sambungan, $sql);
-                while ($pesakit = mysqli_fetch_array($data)) {
-                    echo "<option value='$pesakit[idpesakit]'>$pesakit[namapesakit]</option>";
-                }
-            ?>
-        </select>
-    </div>
-    
-    <button class="papar" name="submit" type="submit">Papar</button>
-</form>
-
-<script>
-    function papar_pilihan() {
-        var pilih = document.getElementById("pilih").value;
-        
-        if (pilih == 1) {
-            paparDoktor = 'block';
-            paparPesakit = 'none';
-        } 
-        else if (pilih == 2) {
-            paparDoktor = 'none';
-            paparPesakit = 'block';
-        }
-        document.getElementById('doktor').style.display = paparDoktor;
-        document.getElementById('pesakit').style.display = paparPesakit;
-    }
 </script>
