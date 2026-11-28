@@ -4,7 +4,6 @@
 ?>
 
 <link rel="stylesheet" href="asenarai.css">
-<link rel="stylesheet" href="abutton.css">
 
 <table>
     <caption>SENARAI DOKTOR</caption>
@@ -27,9 +26,7 @@
             echo "<tr> <td>$doktor[iddoktor]</td>
                         <td>$doktor[namadoktor]</td>
                         <td><img width= 100 src= 'imej/$doktor[gambar]'></td>   
-                        <td>$doktor[password]</td>
                         <td>$doktor[nobilik]</td>
-                        <td>$doktor[namakepakaran]</td>
                         <td>
                             <a href='doktor_update.php?iddoktor=$iddoktor' title='update'>
                                 <img src='imej/update.png'>
@@ -37,7 +34,7 @@
                         </td>
                         <td>
                             <a href='javascript:padam(\"$iddoktor\");' title='delete'>
-                                <img src='imej/delete.png'>
+
                             </a>
                         </td>
                     </tr>";
