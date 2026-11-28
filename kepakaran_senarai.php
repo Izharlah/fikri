@@ -1,6 +1,6 @@
 <?php
     include("sambungan.php");
-    include("doktor_menu.php");
+    include("pelanggan_menu.php");
 ?>
 
 <link rel="stylesheet" href="asenarai.css">
