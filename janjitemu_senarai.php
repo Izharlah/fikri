@@ -5,9 +5,7 @@
 
     $idpesakit = $_SESSION["idpengguna"];
 
-    $sql = "select * from pesakit where idpesakit = '$idpesakit'"; 
-    $result = mysqli_query($sambungan, $sql);
-    $pesakit = mysqli_fetch_array($result);
+    $sql = "select * from pesakit where idpesakit = '$idpesakit'";
     $namapesakit = $pesakit['namapesakit'];
 ?>
 
